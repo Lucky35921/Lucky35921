@@ -253,7 +253,7 @@ An enterprise-style analytics platform designed to standardize retail data trans
 
 ## 💼 Professional Experience
 
-### Data Engineer — Deloitte
+### Senior Data Engineer — Farmers Insurance
 
 **July 2025 – Present | Grand Rapids, Michigan**
 
